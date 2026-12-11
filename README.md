@@ -2,9 +2,10 @@
 
 # Hi 👋, I'm Deepak Maurya
 
-💻 Full-Stack Software Engineer | MERN Developer
-⚡ Strong Foundation in C++, System Design & Scalable Backends  
+💻 Full-Stack Software Engineer | MERN Developer <br>
+⚡ Strong Foundation in C++, System Design & Scalable Backends <br>
 🚀 Building High-Performance Web Application Systems
+
 ---
 
 ## 🌐 Socials
