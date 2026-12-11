@@ -1,3 +1,5 @@
+![Deepak Maurya Banner](./banner.png)
+
 # Hi 👋, I'm Deepak Maurya
 
 🎓 Third-Year Engineering Student  
@@ -56,7 +58,6 @@
 
 ## 🎯 Specialization
 
-```diff
 + Full Stack MERN Developer
 + React.js & Next.js Enthusiast
 + Strong Foundation in C++, Python & JavaScript
@@ -64,22 +65,3 @@
 + Problem Solving & LeetCode Practice
 + REST API Development & Integration
 + Database Design & Management
-```
-
----
-
-## 🚀 Current Goals
-
-- 📚 Strengthening Data Structures & Algorithms using C++.
-- 🧩 Consistently solving problems on LeetCode.
-- 💻 Building full-stack applications using the MERN stack.
-- 🌱 Exploring modern web development technologies.
-- 🎯 Preparing for software engineering internships and placements.
-
----
-
-## 🤝 Let's Connect
-
-I'm always open to collaborating on interesting projects, discussing technology, and connecting with fellow developers.
-
-⭐ *"Consistency is the key to mastering problem-solving and building great software."
