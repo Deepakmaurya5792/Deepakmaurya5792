@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Deepak Maurya
 
-🎓 Third-Year Engineering Student  
+🎓 Pre-final Year Engineering Student  
 💻 Passionate about C++ & Data Structures  
 🚀 Aspiring Software Engineer
 
