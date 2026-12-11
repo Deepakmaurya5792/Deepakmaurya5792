@@ -2,10 +2,9 @@
 
 # Hi 👋, I'm Deepak Maurya
 
-🎓 Pre-final Year Engineering Student  
-💻 Passionate about C++ & Data Structures  
-🚀 Aspiring Software Engineer
-
+💻 Full-Stack Software Engineer | MERN Developer
+⚡ Strong Foundation in C++, System Design & Scalable Backends  
+🚀 Building High-Performance Web Application Systems
 ---
 
 ## 🌐 Socials
